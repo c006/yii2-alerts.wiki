@@ -35,11 +35,11 @@ Layout (main):
 
 <pre>
     <div class="container">
-        <php?= Breadcrumbs::widget([
+        ?= Breadcrumbs::widget([
             'links' => isset($this->params['breadcrumbs']) ? $this->params['breadcrumbs'] : [],
                                 ]) ?>
-        < ?= Alert::widget() ?>
-        < ?= \c006\alerts\Alerts::widget(['countdown' => '8']) ?>
-        < ?= $content ?>
+        ?= Alert::widget() ?>
+        ?= \c006\alerts\Alerts::widget(['countdown' => '8']) ?>
+        ?= $content ?>
     </div>
 </pre>
