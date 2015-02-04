@@ -36,7 +36,7 @@ Layout (main):
 <pre>
     <div class="container">
         <?= Breadcrumbs::widget([
-                                    'links' => isset($this->params['breadcrumbs']) ? $this->params['breadcrumbs'] : [],
+            'links' => isset($this->params['breadcrumbs']) ? $this->params['breadcrumbs'] : [],
                                 ]) ?>
         <?= Alert::widget() ?>
         <?= \c006\alerts\Alerts::widget(['countdown' => '8']) ?>
